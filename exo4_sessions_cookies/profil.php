@@ -1,7 +1,3 @@
-<form method="post">
-    Username: <input type="text" name="username">
-    <button type="submit">Envoyer</button>
-</form>
 
 <?php
 session_start();
